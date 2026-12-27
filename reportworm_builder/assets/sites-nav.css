@@ -24,8 +24,12 @@ nav#sites-nav div.active {
     border-bottom: 0;
 }
 
-nav#sites-nav div#site-title {
+nav#sites-nav div.nav-hub {
     font-weight: bold;
+}
+
+nav#sites-nav div.nav-hub a {
+    text-decoration: none;
 }
 
 nav#sites-nav div a, nav#sites-nav div span {

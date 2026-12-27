@@ -1,6 +1,6 @@
 {
     "reportworm-hub": {
-        "name": "Hub",
+        "name": "Reportworm",
         "url": "https://reportworm.com/",
         "class": "nav-hub"
     },
@@ -8,12 +8,12 @@
         "name": "Standings",
         "url": "https://standings.reportworm.com/"
     },
-    "reportworm-champs": {
-        "name": "<em>Champions</em> Stats",
-        "url": "https://champs.reportworm.com/"
-    },
     "reportworm-meta": {
         "name": "Metagame",
         "url": "https://meta.reportworm.com/"
+    },
+    "reportworm-champs": {
+        "name": "<em>Champions</em> Stats",
+        "url": "https://champs.reportworm.com/"
     }
 }

@@ -7,7 +7,6 @@
             <span></span>
         </label>
         <div class="nav-items">
-            <div id="site-title"><span>Reportworm</span></div>
             <div v-for="site in sitesNav" :class="[ site.class, { active: site.active }]">
                 <a :href="`${site.url}`"
                     v-html="site.name"
